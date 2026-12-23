@@ -107,7 +107,7 @@ jobs:
 
 ## publish-python-package workflow
 
-> [!INFO]
+> [!WARNING]
 > For an out-of-the-box python package release workflow, which includes a GitHub Release and tag, consider using [release-python-package](#release-python-package-workflow) instead.
 
 This workflow builds and publishes a pure python package distribution on Pypi and Anaconda.org.
